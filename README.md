@@ -13,6 +13,9 @@ a feedforward neural network implemented in PyTorch.
 
 https://github.com/mohini5782/Stock-Market-Analysis
 
-<img width="532" height="2164" alt="mermaid-diagram" src="https://github.com/user-attachments/assets/2a93bbd9-ec85-4eca-a2f8-531a01a7b4c1" />
+
+<img width="990" height="4736" alt="mermaid-diagram (1)" src="https://github.com/user-attachments/assets/98051caa-c130-4652-943e-3a44a060a3b5" />
+
+
 
 
